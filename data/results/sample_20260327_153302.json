@@ -1,0 +1,44 @@
+{
+    "video_path": "data\\input_videos\\sample.mp4",
+    "extracted_audio_path": "C:\\Users\\azizg\\Desktop\\pfe-d\\data\\extracted_audio\\sample_20260327_153302_extracted.wav",
+    "processed_audio_path": "C:\\Users\\azizg\\Desktop\\pfe-d\\data\\processed_audio\\sample_20260327_153302_processed.wav",
+    "sample_rate": 16000,
+    "duration": 11.552,
+    "clarity_score": 66.06,
+    "engagement_score": 82.53,
+    "global_score": 72.65,
+    "dominant_emotion": "energetic",
+    "interpretation": "La performance vocale globale est correcte. Le score de clarté est de 66.06/100, le score d'engagement est de 82.53/100, et l'émotion dominante estimée est 'energetic'.",
+    "recommendations": [
+        "Améliorer l'articulation et maintenir un niveau vocal plus constant.",
+        "Réduire les pauses trop fréquentes ou les segments peu audibles."
+    ],
+    "features": {
+        "mfcc_means": [
+            -352.1046447753906,
+            36.83938217163086,
+            9.540348052978516,
+            24.320863723754883,
+            14.395833015441895,
+            -3.9326252937316895,
+            -4.264161109924316,
+            -11.3723726272583,
+            -20.341747283935547,
+            -8.654905319213867,
+            -8.974987030029297,
+            -2.0489094257354736,
+            -3.732473850250244
+        ],
+        "pitch_mean": 157.5960748492224,
+        "pitch_std": 20.659498832110476,
+        "energy_mean": 0.051514893770217896,
+        "energy_std": 0.06010711193084717,
+        "zcr_mean": 0.053516704074585635,
+        "zcr_std": 0.08213419013823167,
+        "spectral_centroid_mean": 1144.5063671867777,
+        "spectral_centroid_std": 1213.9827374396184,
+        "spectral_bandwidth_mean": 1145.524822875598,
+        "spectral_bandwidth_std": 952.8919382757182,
+        "voiced_ratio": 0.4530386740331492
+    }
+}

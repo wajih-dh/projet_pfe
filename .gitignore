@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+data/temp/
+data/extracted_audio/
+data/processed_audio/
+data/reports/
+.vscode/
+.idea/venv/ 
+venv312/ 
+__pycache__/ 
+*.pyc 
+.env 
+node_modules/ 
+dist/ 
+build/ 
